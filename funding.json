@@ -1,0 +1,78 @@
+{
+    "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+    "version": "v1.1.0",
+    "entity": {
+        "type": "individual",
+        "role": "owner",
+        "name": "Gabriel Mezzetti",
+        "email": "gabrielmezzetti173@gmail.com",
+        "phone": "",
+        "description": "Technical artist and developer from Jacareí, Brazil, behind Mezzetti4096 Studio. I design and build real-time 3D tools for the web, and I'm the solo maintainer of Expctral.",
+        "webpageUrl": {
+            "url": "https://mezzetti4096.github.io/expctral/",
+            "wellKnown": "https://mezzetti4096.github.io/expctral/.well-known/funding-manifest-urls"
+        }
+    },
+    "projects": [{
+        "guid": "expctral",
+        "name": "Expctral",
+        "description": "Expctral is an open-core toolkit for authoring real-time 3D shaders in the browser on three.js, WebGPU and TSL. Prism Studio is a visual node editor that compiles graphs to clean TSL and ejects a standalone TypeScript file that depends only on standard three.js, so there is no lock-in. The Expctral Registry is a public catalog of portable WebGPU shader packages that keeps the provenance of every remix. Funding pays for maintainer time to ship a stable editor, more node categories, documentation and tutorials.",
+        "webpageUrl": {
+            "url": "https://mezzetti4096.github.io/expctral/",
+            "wellKnown": "https://mezzetti4096.github.io/expctral/.well-known/funding-manifest-urls"
+        },
+        "repositoryUrl": {
+            "url": "https://github.com/MEZZETTI4096/expctral"
+        },
+        "licenses": ["spdx:Apache-2.0"],
+        "tags": ["webgpu", "threejs", "shaders", "3d", "graphics", "node-editor", "developer-tools", "creative-coding", "web"]
+    }],
+    "funding": {
+        "channels": [
+            {
+                "guid": "github-sponsors",
+                "type": "payment-provider",
+                "address": "https://github.com/sponsors/MEZZETTI4096",
+                "description": "Monthly or one-time sponsorship through GitHub Sponsors."
+            },
+            {
+                "guid": "bank",
+                "type": "bank",
+                "address": "",
+                "description": "Direct bank transfer to an account in Brazil. Please e-mail gabrielmezzetti173@gmail.com for details."
+            }
+        ],
+        "plans": [
+            {
+                "guid": "v1-stable-editor",
+                "status": "active",
+                "name": "V1.0: stable Prism Studio",
+                "description": "Stable Prism Studio release, documentation and first tutorials.",
+                "amount": 3000,
+                "currency": "USD",
+                "frequency": "one-time",
+                "channels": ["github-sponsors", "bank"]
+            },
+            {
+                "guid": "v1-5-collaboration",
+                "status": "active",
+                "name": "V1.5: collaboration and real payouts",
+                "description": "Real-time collaboration (Yjs/CRDT), Registry with real payouts for creators and more export targets.",
+                "amount": 10000,
+                "currency": "USD",
+                "frequency": "one-time",
+                "channels": ["github-sponsors", "bank"]
+            },
+            {
+                "guid": "monthly-support",
+                "status": "active",
+                "name": "Monthly support",
+                "description": "Any recurring amount to keep the core open and maintained.",
+                "amount": 0,
+                "currency": "USD",
+                "frequency": "monthly",
+                "channels": ["github-sponsors"]
+            }
+        ]
+    }
+}
