@@ -5,6 +5,15 @@ Landing page da **Expctral**, ecossistema open-core de criação 3D no navegador
 - Página no ar: https://mezzetti4096.github.io/expctral/
 - Idiomas: inglês, português e chinês (`?lang=en`, `?lang=pt`, `?lang=zh`)
 
+## Apoie a Expctral / Sponsor
+[![Sponsor](https://img.shields.io/badge/sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/MEZZETTI4096)
+
+- **Pessoas:** US$ 5, 15 ou 50 por mês em [github.com/sponsors/MEZZETTI4096](https://github.com/sponsors/MEZZETTI4096).
+- **Empresas:** a partir de US$ 250 por mês (logo na landing, no Registry e neste README). Formatos sob medida: gabrielmezzetti173@gmail.com.
+- **Fundos de open source:** o [`funding.json`](funding.json) segue o padrão do FLOSS/fund.
+
+Licença: [Apache 2.0](LICENSE).
+
 ## O que tem na V2
 - **Sinapse Engine real no hero e no Prism Studio**: `THREE.WebGPURenderer` (three r186, via CDN) com TSL — compute shader em storage buffer no WebGPU, fallback automático para WebGL2 e, sem GPU, para Canvas 2D.
 - **Telemetria ao vivo**: FPS, tempo de quadro e renderizador medidos no navegador de quem visita (nada fixo).
@@ -38,6 +47,4 @@ Landing page da **Expctral**, ecossistema open-core de criação 3D no navegador
 - **Scripts:** o código saiu do HTML para `app.js` e `atualizacoes/app.js`, para a CSP não depender de hash de script grande.
 
 ## Configuração
-Sem build. No início de `app.js`, o objeto `LINKS` guarda os links que ainda não existem
-(apoio/checkout, B2B, WhatsApp, Discord, X). Enquanto estiverem vazios, os botões de apoio mostram "Abertura em breve"
-e o WhatsApp não aparece. Preencha e publique para ativar. `FUNDING.raisedBRL` (logo abaixo) liga as barras de progresso das metas.
+Sem build. No início de `app.js`, o objeto `LINKS` guarda os links externos. `support` aponta para o GitHub Sponsors e `b2b` para o e-mail de patrocínio (ativos desde 29/11/2026). WhatsApp, Discord e X continuam vazios: enquanto estiverem assim, não aparecem. `FUNDING.raisedBRL` (logo abaixo) alimenta as barras de progresso das metas: atualize com o total recebido no Sponsors, convertido para reais.

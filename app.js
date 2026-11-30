@@ -6,14 +6,14 @@ document.documentElement.classList.replace('no-js', 'js');
    Links reais ainda não informados ficam vazios: o que depende deles some da página
    (botões de apoio mostram "Abertura em breve", WhatsApp não aparece). Preencha para ativar. */
 const LINKS = {
-  support: '',   // checkout / Open Source Collective / GitHub Sponsors
-  b2b: '',       // formulário ou e-mail de patrocínio B2B
+  support: 'https://github.com/sponsors/MEZZETTI4096',   // GitHub Sponsors (no ar desde 29/11/2026)
+  b2b: 'mailto:gabrielmezzetti173@gmail.com?subject=Expctral%20%E2%80%94%20sponsorship',  // e-mail de patrocínio B2B
   whatsapp: '',  // https://wa.me/55...
   discord: '',
   x: ''
 };
-// Valor arrecadado (R$). null = arrecadação ainda não aberta (adesão ao OSC em andamento).
-const FUNDING = { raisedBRL: null };
+// Valor arrecadado (R$). null = arrecadação fechada. Atualize à mão com o total do GitHub Sponsors.
+const FUNDING = { raisedBRL: 0 };
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const store = {
@@ -94,7 +94,7 @@ pt: {
   'sup.t3a':`Studios e freelancers`,'sup.t3f1':`Suporte prioritário`,'sup.t3f2':`Pipelines privados de Compute`,'sup.t3f3':`Destaque no Registry`,
   'sup.t4a':`Empresas e fundos`,'sup.custom':`Sob medida`,'sup.t4f1':`Dedução fiscal via OSC`,'sup.t4f2':`Sua marca no rodapé do Hub`,'sup.t4f3':`Canal direto de engenharia`,
   'sup.btn':`Quero ser apoiador`,'sup.btnB2B':`Falar sobre patrocínio`,'sup.soon':`Abertura em breve`,
-  'sup.n1':`Valores em reais (BRL). As contribuições serão recebidas pelo Open Source Collective e pelo GitHub Sponsors assim que a adesão for concluída.`,
+  'sup.n1':`Valores aproximados em reais. O apoio é pago em dólar pelo GitHub Sponsors (US$ 5, 15 e 50 por mês; empresas a partir de US$ 250). A adesão ao Open Source Collective segue em andamento.`,
   'sup.n2':`Spectral Registry: o criador fica com 85% de cada venda; 15% custeia a infraestrutura e a evolução da engine.`,
   'road.title':`Roadmap: fases 0 a 4`,'road.sub':`Fases sequenciais com gates de saída. Uma fase só fecha com zero erros no typecheck e a suíte de testes toda verde.`,
   'road.0t':`Fundação e governança`,'road.0d':`Segurança AST, alinhamento de storage buffers, enquadramento OSC e Apache 2.0.`,
@@ -177,7 +177,7 @@ zh: {
   'sup.t3a':`工作室与自由职业者`,'sup.t3f1':`优先支持`,'sup.t3f2':`私有 Compute 管线`,'sup.t3f3':`在 Registry 中获得推荐`,
   'sup.t4a':`企业与基金`,'sup.custom':`定制`,'sup.t4f1':`通过 OSC 享受税务抵扣`,'sup.t4f2':`品牌展示于 Hub 页脚`,'sup.t4f3':`直通工程团队的渠道`,
   'sup.btn':`成为支持者`,'sup.btnB2B':`洽谈赞助`,'sup.soon':`即将开放`,
-  'sup.n1':`价格以巴西雷亚尔（BRL）计。完成入驻后，捐助将通过 Open Source Collective 和 GitHub Sponsors 接收。`,
+  'sup.n1':`价格为巴西雷亚尔近似值。支持通过 GitHub Sponsors 以美元支付（每月 5、15、50 美元；企业 250 美元起）。Open Source Collective 入驻仍在进行中。`,
   'sup.n2':`Spectral Registry：每笔销售的 85% 归创作者；15% 用于基础设施和引擎发展。`,
   'road.title':`路线图：第 0 至 4 阶段`,'road.sub':`按顺序推进并设有退出关卡。只有类型检查零错误、测试全部通过，阶段才算完成。`,
   'road.0t':`基础与治理`,'road.0d':`AST 安全、存储缓冲区对齐、OSC 与 Apache 2.0 框架。`,
