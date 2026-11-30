@@ -6,14 +6,14 @@ document.documentElement.classList.replace('no-js', 'js');
    Links reais ainda não informados ficam vazios: o que depende deles some da página
    (botões de apoio mostram "Abertura em breve", WhatsApp não aparece). Preencha para ativar. */
 const LINKS = {
-  support: '',   // checkout / Open Source Collective / GitHub Sponsors
-  b2b: '',       // formulário ou e-mail de patrocínio B2B
+  support: 'https://github.com/sponsors/MEZZETTI4096',   // GitHub Sponsors (no ar desde 29/11/2026)
+  b2b: 'mailto:gabrielmezzetti173@gmail.com?subject=Expctral%20%E2%80%94%20sponsorship',  // e-mail de patrocínio B2B
   whatsapp: '',  // https://wa.me/55...
   discord: '',
   x: ''
 };
-// Valor arrecadado (R$). null = arrecadação ainda não aberta (adesão ao OSC em andamento).
-const FUNDING = { raisedBRL: null };
+// Valor arrecadado (R$). null = arrecadação fechada. Atualize à mão com o total do GitHub Sponsors.
+const FUNDING = { raisedBRL: 0 };
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const store = {
@@ -30,7 +30,7 @@ pt: {
   'hero.sub':`A plataforma open-core de criação 3D com aceleração WebGPU nativa, transpilador TSL e compilação em TypeScript autônomo sob licença Apache 2.0.`,
   'cta.support':`Quero ser apoiador`,'cta.try':`Testar protótipo do Prism Studio`,
   'trust.fps':`medido ao vivo no seu navegador`,'trust.frame':`tempo médio de quadro`,'trust.backend':`renderizador ativo`,
-  'trust.license':`licença do runtime e do compilador`,'trust.osc':`hospedagem fiscal · planejada · 501(c)(6)`,'trust.sponsors':`canal de patrocínio · planejado`,
+  'trust.license':`licença do runtime e do compilador`,'trust.osc':`hospedagem fiscal · planejada · 501(c)(6)`,'trust.sponsors':`canal de patrocínio · no ar`,
   'pain.title':`Seu trabalho não deveria ficar refém de uma plataforma.`,'pain.close':`A Expctral nasceu para acabar com isso.`,
   'pain.1':`Se eu sair da plataforma, meu projeto fica para trás.`,
   'pain.2':`Meus shaders são strings concatenadas que quebram e não dá para depurar.`,
@@ -92,9 +92,9 @@ pt: {
   'sup.t1a':`Entusiastas e devs`,'sup.t1f1':`Acesso ao Spectral Registry`,'sup.t1f2':`Insígnia de apoiador no perfil`,'sup.t1f3':`Canal privado no Discord`,
   'sup.t2a':`Criadores 3D e indies`,'sup.t2f1':`Builds antecipados do Sinapse`,'sup.t2f2':`Ejetor de código avançado`,'sup.t2f3':`5 GB no R2 Storage`,
   'sup.t3a':`Studios e freelancers`,'sup.t3f1':`Suporte prioritário`,'sup.t3f2':`Pipelines privados de Compute`,'sup.t3f3':`Destaque no Registry`,
-  'sup.t4a':`Empresas e fundos`,'sup.custom':`Sob medida`,'sup.t4f1':`Dedução fiscal via OSC`,'sup.t4f2':`Sua marca no rodapé do Hub`,'sup.t4f3':`Canal direto de engenharia`,
+  'sup.t4a':`Empresas e fundos`,'sup.custom':`Sob medida`,'sup.t4f1':`Dedução fiscal via OSC (em breve)`,'sup.t4f2':`Sua marca no rodapé do Hub`,'sup.t4f3':`Canal direto de engenharia`,
   'sup.btn':`Quero ser apoiador`,'sup.btnB2B':`Falar sobre patrocínio`,'sup.soon':`Abertura em breve`,
-  'sup.n1':`Valores em reais (BRL). As contribuições serão recebidas pelo Open Source Collective e pelo GitHub Sponsors assim que a adesão for concluída.`,
+  'sup.n1':`Valores aproximados em reais. O apoio é pago em dólar pelo GitHub Sponsors (US$ 5, 15 e 50 por mês; empresas a partir de US$ 250). A adesão ao Open Source Collective segue em andamento.`,
   'sup.n2':`Spectral Registry: o criador fica com 85% de cada venda; 15% custeia a infraestrutura e a evolução da engine.`,
   'road.title':`Roadmap: fases 0 a 4`,'road.sub':`Fases sequenciais com gates de saída. Uma fase só fecha com zero erros no typecheck e a suíte de testes toda verde.`,
   'road.0t':`Fundação e governança`,'road.0d':`Segurança AST, alinhamento de storage buffers, enquadramento OSC e Apache 2.0.`,
@@ -121,7 +121,7 @@ zh: {
   'hero.sub':`开放核心 3D 创作平台：原生 WebGPU 加速、TSL 转译器，以及基于 Apache 2.0 许可的独立 TypeScript 编译。`,
   'cta.support':`成为支持者`,'cta.try':`试用 Prism Studio 原型`,
   'trust.fps':`在你的浏览器中实时测量`,'trust.frame':`平均帧时间`,'trust.backend':`当前渲染器`,
-  'trust.license':`运行时与编译器许可`,'trust.osc':`财务托管 · 计划中 · 501(c)(6)`,'trust.sponsors':`赞助渠道 · 计划中`,
+  'trust.license':`运行时与编译器许可`,'trust.osc':`财务托管 · 计划中 · 501(c)(6)`,'trust.sponsors':`赞助渠道 · 已上线`,
   'pain.title':`你的作品不该被某个平台绑架。`,'pain.close':`Expctral 正是为终结这一切而生。`,
   'pain.1':`一旦离开平台，我的项目就带不走。`,'pain.2':`我的着色器是拼接起来的字符串，一出错就无从调试。`,
   'pain.3':`着色器语言一变，我就得全部重写。`,'pain.4':`每次都要从一张白纸开始。`,'pain.5':`还没开始创作，就得先装插件和庞大的软件。`,
@@ -175,9 +175,9 @@ zh: {
   'sup.t1a':`爱好者与开发者`,'sup.t1f1':`访问 Spectral Registry`,'sup.t1f2':`个人资料上的支持者徽章`,'sup.t1f3':`Discord 私密频道`,
   'sup.t2a':`3D 创作者与独立开发者`,'sup.t2f1':`Sinapse 抢先版本`,'sup.t2f2':`高级代码导出器`,'sup.t2f3':`5 GB R2 存储空间`,
   'sup.t3a':`工作室与自由职业者`,'sup.t3f1':`优先支持`,'sup.t3f2':`私有 Compute 管线`,'sup.t3f3':`在 Registry 中获得推荐`,
-  'sup.t4a':`企业与基金`,'sup.custom':`定制`,'sup.t4f1':`通过 OSC 享受税务抵扣`,'sup.t4f2':`品牌展示于 Hub 页脚`,'sup.t4f3':`直通工程团队的渠道`,
+  'sup.t4a':`企业与基金`,'sup.custom':`定制`,'sup.t4f1':`通过 OSC 享受税务抵扣（即将推出）`,'sup.t4f2':`品牌展示于 Hub 页脚`,'sup.t4f3':`直通工程团队的渠道`,
   'sup.btn':`成为支持者`,'sup.btnB2B':`洽谈赞助`,'sup.soon':`即将开放`,
-  'sup.n1':`价格以巴西雷亚尔（BRL）计。完成入驻后，捐助将通过 Open Source Collective 和 GitHub Sponsors 接收。`,
+  'sup.n1':`价格为巴西雷亚尔近似值。支持通过 GitHub Sponsors 以美元支付（每月 5、15、50 美元；企业 250 美元起）。Open Source Collective 入驻仍在进行中。`,
   'sup.n2':`Spectral Registry：每笔销售的 85% 归创作者；15% 用于基础设施和引擎发展。`,
   'road.title':`路线图：第 0 至 4 阶段`,'road.sub':`按顺序推进并设有退出关卡。只有类型检查零错误、测试全部通过，阶段才算完成。`,
   'road.0t':`基础与治理`,'road.0d':`AST 安全、存储缓冲区对齐、OSC 与 Apache 2.0 框架。`,
