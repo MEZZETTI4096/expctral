@@ -700,6 +700,10 @@ kbd{font-family:var(--mono);font-size:.72rem;color:var(--text);border:1px solid 
 .foot a{color:var(--muted);text-decoration:none}
 .foot a:hover{color:var(--text);text-decoration:underline;text-underline-offset:.2em}
 .sponsor-slot{padding:var(--s-m);text-align:center;color:var(--muted);font-size:.92rem}
+a.sponsor-slot{display:block;text-decoration:none;color:var(--text);transition:border-color .2s,color .2s}
+a.sponsor-slot:hover,a.sponsor-slot:focus-visible{color:var(--copper)}
+.stat b a{color:inherit;text-decoration:none}
+.stat b a:hover{text-decoration:underline}
 .legal{margin-top:var(--s-xl);padding-top:var(--s-m);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;color:var(--faint);font-size:.85rem}
 @media (min-width:860px){.foot-grid{grid-template-columns:1.4fr 1fr 1.2fr}}
 
@@ -743,9 +747,10 @@ kbd{font-family:var(--mono);font-size:.72rem;color:var(--text);border:1px solid 
     <nav class="nav" aria-label="Main" data-i18n-aria="a.nav">
       <a href="#superficies" data-i18n="nav.surf">Surfaces</a>
       <a href="#arquitetura" data-i18n="nav.arch">Architecture</a>
-      <a href="#governanca" data-i18n="nav.gov">OSC governance</a>
+      <a href="#governanca" data-i18n="nav.gov">Governance</a>
       <a href="#roadmap" data-i18n="nav.road">Roadmap</a>
       <a href="atualizacoes/" data-i18n="nav.upd">Updates</a>
+      <a href="#apoio" data-i18n="nav.sponsor">♥&#xFE0E; Sponsor</a>
     </nav>
     <div class="langs" role="group" aria-label="Language / Idioma / 语言">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -797,8 +802,8 @@ kbd{font-family:var(--mono);font-size:.72rem;color:var(--text);border:1px solid 
     <div class="stat stat--live"><b><i class="pulse"></i><span id="trFps">—</span> FPS</b><span data-i18n="trust.fps">measured live in your browser</span></div>
     <div class="stat stat--live"><b><span id="trMs">—</span>&nbsp;ms</b><span data-i18n="trust.frame">average frame time</span></div>
     <div class="stat stat--live"><b id="trBackend">—</b><span data-i18n="trust.backend">active renderer</span></div>
-    <div class="stat"><b>Apache 2.0</b><span data-i18n="trust.license">runtime and compiler license</span></div>
-    <div class="stat"><b>Open Source Collective</b><span data-i18n="trust.osc">fiscal host · planned · 501(c)(6)</span></div>
+    <div class="stat"><b><a href="https://github.com/MEZZETTI4096/expctral/blob/main/LICENSE" target="_blank" rel="noopener">Apache 2.0</a></b><span data-i18n="trust.license">runtime and compiler license</span></div>
+    <div class="stat"><b><a href="https://dir.fundingjson.org/" target="_blank" rel="noopener">FLOSS/fund</a></b><span data-i18n="trust.floss">funding.json · listed in the directory</span></div>
     <div class="stat"><b><a href="https://github.com/sponsors/MEZZETTI4096" target="_blank" rel="noopener">GitHub Sponsors</a></b><span data-i18n="trust.sponsors">sponsorship channel · live</span></div>
   </div>
 </section>
@@ -1240,6 +1245,15 @@ material.colorNode = <span class="k">mix</span>(
           <div class="gcard glass reticle hoverable" style="--c:var(--copper)"><h3 class="h"><svg width="18" height="18" style="color:var(--copper)"><use href="#i-vortex"/></svg>Open Source Collective</h3><p data-i18n="gov.l2">Planned fiscal host (501(c)(6)) to receive community and B2B support with financial transparency.</p></div>
           <div class="gcard glass reticle hoverable" style="--c:var(--violet)"><h3 class="h"><svg width="18" height="18" style="color:var(--violet)"><use href="#i-refract"/></svg>Build in public</h3><p data-i18n="gov.l3">Development in sequential phases with acceptance gates: zero type errors and all tests green before anything ships.</p></div>
         </div>
+        <div class="gcard glass reticle investors" style="--c:var(--copper);margin-top:var(--s-s)">
+          <h3 class="h" data-i18n="gov.invT">Investors &amp; companies</h3>
+          <p data-i18n="gov.invP">Expctral is open to pre-seed conversations, company sponsorships and pilots with teams shipping 3D on the web. Write directly to the founder.</p>
+          <div class="links" style="margin-top:var(--s-s)">
+            <a class="btn btn--primary btn--sm" href="mailto:gabrielmezzetti173@gmail.com?subject=Expctral%20%E2%80%94%20investor%2Fcompany%20inquiry" data-i18n="gov.invMail">Email the founder</a>
+            <a class="btn btn--glass btn--sm" href="https://github.com/sponsors/MEZZETTI4096" target="_blank" rel="noopener" data-i18n="gov.invSp">Company sponsorship (from US$ 250/mo)</a>
+            <a class="btn btn--glass btn--sm" href="https://github.com/MEZZETTI4096/expctral/blob/main/funding.json" target="_blank" rel="noopener">funding.json</a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -1292,7 +1306,7 @@ material.colorNode = <span class="k">mix</span>(
       </article>
     </div>
     <div class="notes">
-      <p data-i18n="sup.n1">Approximate prices in Brazilian reais. Support is paid in US dollars through GitHub Sponsors (US$ 5, 15 and 50 per month; companies from US$ 250). Open Source Collective enrollment is still in progress.</p>
+      <p data-i18n="sup.n1">Approximate prices in Brazilian reais. Support is paid in US dollars through GitHub Sponsors (US$ 5, 15 and 50 per month; companies from US$ 250). Public goal: 10 monthly sponsors, tracked on GitHub Sponsors. Fiscal hosting through the Open Source Collective is planned.</p>
       <p data-i18n="sup.n2">Spectral Registry: 85% of every sale goes to the creator; 15% funds infrastructure and engine development.</p>
     </div>
   </div>
@@ -1343,9 +1357,11 @@ material.colorNode = <span class="k">mix</span>(
       <details><summary data-i18n="faq.q2">Can I use it in a commercial product?</summary><div class="ans"><p data-i18n="faq.a2">Yes. Apache 2.0 allows unrestricted commercial use without opening your product's code, grants an explicit patent license from every contributor and only asks you to keep the copyright notices in modified original files.</p></div></details>
       <details><summary data-i18n="faq.q3">What if my browser doesn't support WebGPU?</summary><div class="ans"><p data-i18n="faq.a3">Expctral falls back to WebGL2 automatically. TSL transpiles to both WebGPU and WebGL, so the code you write today is future-proof. The live counter at the top of this page shows which renderer your browser is using right now.</p></div></details>
       <details><summary data-i18n="faq.q4">Where will my support go?</summary><div class="ans"><p data-i18n="faq.a4">The first goal (R$ 15,000) covers servers, domains, certificates and the initial Sinapse Compiler infrastructure. The second (R$ 50,000) consolidates Prism Studio, brings in senior engineering support and prepares the angel round.</p></div></details>
-      <details><summary data-i18n="faq.q5">How does OSC governance work?</summary><div class="ans"><p data-i18n="faq.a5">The plan is fiscal hosting through the Open Source Collective, a US 501(c)(6) nonprofit, with GitHub Sponsors integration for community and B2B sponsorship and public financial transparency. Enrollment is still in progress.</p></div></details>
+      <details><summary data-i18n="faq.q5">How is the money managed?</summary><div class="ans"><p data-i18n="faq.a5">Today support comes in through GitHub Sponsors. Fiscal hosting through the Open Source Collective, a US 501(c)(6) nonprofit, is planned to add invoices for companies and public financial transparency; enrollment has not started yet.</p></div></details>
       <details><summary data-i18n="faq.q6">How does the marketplace work?</summary><div class="ans"><p data-i18n="faq.a6">In the Spectral Registry, creators publish TSL materials, presets and 3D projects. 85% of each sale goes to the creator and 15% stays with the platform for infrastructure and engine development.</p></div></details>
       <details><summary data-i18n="faq.q7">Can I use the platform already?</summary><div class="ans"><p data-i18n="faq.a7">Development follows phases 0 to 4 (see the roadmap above). Today you can create a real account on the Spectral Registry, open Prism Studio, and try the prototype on this page to eject its TypeScript.</p></div></details>
+      <details><summary data-i18n="faq.q8">How do I sponsor Expctral?</summary><div class="ans"><p data-i18n="faq.a8">Through GitHub Sponsors: US$ 5, 15 or 50 per month for individuals, and from US$ 250 per month for companies, which also get their logo in the Hub footer. Companies that need a custom agreement can email gabrielmezzetti173@gmail.com.</p></div></details>
+      <details><summary data-i18n="faq.q9">Does Expctral receive open source funds?</summary><div class="ans"><p data-i18n="faq.a9">Expctral publishes a funding.json manifest and is listed on the FLOSS/fund directory, so open source funds can find and evaluate it. No grant has been received yet.</p></div></details>
     </div>
   </div>
 </section>
@@ -1393,7 +1409,7 @@ material.colorNode = <span class="k">mix</span>(
       </div>
       <div>
         <h2 data-i18n="foot.sponsors">B2B sponsors</h2>
-        <div class="sponsor-slot glass reticle" data-i18n="foot.slot">Your brand here with a B2B sponsorship.</div>
+        <a class="sponsor-slot glass reticle" href="https://github.com/sponsors/MEZZETTI4096" target="_blank" rel="noopener" data-i18n="foot.slot">Be the first sponsor →</a>
       </div>
     </div>
     <div class="legal">
@@ -1406,33 +1422,6 @@ material.colorNode = <span class="k">mix</span>(
 <a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Talk on WhatsApp" data-i18n-aria="wa" hidden>
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
 </a>
-<dialog id="supportDlg" aria-labelledby="supTitle">
-  <div class="info">
-    <p class="eyebrow" id="supTier">SUPPORT TIERS</p>
-    <h2 class="h" id="supTitle" data-i18n="dlg.supTitle">Support opens with the Open Source Collective</h2>
-    <p data-i18n="dlg.supP1">Expctral is enrolling in fiscal hosting through the Open Source Collective (501(c)(6)) and GitHub Sponsors. As soon as enrollment is complete, this button takes you straight to the checkout of the tier you chose.</p>
-    <p data-i18n="dlg.supP2">Your support will fund servers, domains, certificates and the Sinapse Compiler (V1.0 goal: R$ 15,000), then Prism Studio and senior engineering (V1.5 goal: R$ 50,000). The code stays open under Apache 2.0.</p>
-    <div class="ctas">
-      <a class="btn btn--primary btn--sm" href="https://github.com/MEZZETTI4096/expctral" target="_blank" rel="noopener" data-i18n="dlg.repo">Follow the repository on GitHub</a>
-      <button type="button" class="btn btn--glass btn--sm" data-close data-i18n="eject.close">Close</button>
-    </div>
-  </div>
-</dialog>
-<dialog id="b2bDlg" aria-labelledby="b2bTitle">
-  <div class="info">
-    <p class="eyebrow">B2B // <b>SPONSORSHIP &amp; INVESTMENT</b></p>
-    <h2 class="h" id="b2bTitle" data-i18n="dlg.b2bTitle">Corporate support for open infrastructure</h2>
-    <ul>
-      <li data-i18n="dlg.b2b1">B2B sponsorship through the Open Source Collective (planned), with your brand in the Hub footer and a direct engineering channel.</li>
-      <li data-i18n="dlg.b2b2">Angel investment formalized through a Convertible Loan (Mútuo Conversível, Brazil) or a SAFE (United States), converting into equity at the international restructuring.</li>
-    </ul>
-    <p data-i18n="dlg.b2b3">The official contact channel for companies and investors will be published here.</p>
-    <div class="ctas">
-      <a class="btn btn--primary btn--sm" href="https://github.com/MEZZETTI4096/expctral" target="_blank" rel="noopener" data-i18n="dlg.repo">Follow the repository on GitHub</a>
-      <button type="button" class="btn btn--glass btn--sm" data-close data-i18n="eject.close">Close</button>
-    </div>
-  </div>
-</dialog>
 
 <div class="ada" id="ada">
   <section class="ada-panel glass reticle" id="adaPanel" aria-labelledby="adaTitle" hidden>

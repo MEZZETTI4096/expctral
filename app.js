@@ -25,12 +25,12 @@ const store = {
 const I18N = {
 pt: {
   'skip':`Pular para o conteúdo`,
-  'nav.surf':`Superfícies`,'nav.arch':`Arquitetura`,'nav.gov':`Governança OSC`,'nav.road':`Roadmap`,
+  'nav.surf':`Superfícies`,'nav.arch':`Arquitetura`,'nav.gov':`Governança`,'nav.road':`Roadmap`,
   'hero.title':`Crie 3D no navegador. O código é seu.`,
   'hero.sub':`A plataforma open-core de criação 3D com aceleração WebGPU nativa, transpilador TSL e compilação em TypeScript autônomo sob licença Apache 2.0.`,
   'cta.support':`Quero ser apoiador`,'cta.try':`Testar protótipo do Prism Studio`,
   'trust.fps':`medido ao vivo no seu navegador`,'trust.frame':`tempo médio de quadro`,'trust.backend':`renderizador ativo`,
-  'trust.license':`licença do runtime e do compilador`,'trust.osc':`hospedagem fiscal · planejada · 501(c)(6)`,'trust.sponsors':`canal de patrocínio · no ar`,
+  'trust.license':`licença do runtime e do compilador`,'trust.floss':`funding.json · listado no diretório`,'trust.sponsors':`canal de patrocínio · no ar`,
   'pain.title':`Seu trabalho não deveria ficar refém de uma plataforma.`,'pain.close':`A Expctral nasceu para acabar com isso.`,
   'pain.1':`Se eu sair da plataforma, meu projeto fica para trás.`,
   'pain.2':`Meus shaders são strings concatenadas que quebram e não dá para depurar.`,
@@ -94,7 +94,7 @@ pt: {
   'sup.t3a':`Studios e freelancers`,'sup.t3f1':`Suporte prioritário`,'sup.t3f2':`Pipelines privados de Compute`,'sup.t3f3':`Destaque no Registry`,
   'sup.t4a':`Empresas e fundos`,'sup.custom':`Sob medida`,'sup.t4f1':`Dedução fiscal via OSC (em breve)`,'sup.t4f2':`Sua marca no rodapé do Hub`,'sup.t4f3':`Canal direto de engenharia`,
   'sup.btn':`Quero ser apoiador`,'sup.btnB2B':`Falar sobre patrocínio`,'sup.soon':`Abertura em breve`,
-  'sup.n1':`Valores aproximados em reais. O apoio é pago em dólar pelo GitHub Sponsors (US$ 5, 15 e 50 por mês; empresas a partir de US$ 250). A adesão ao Open Source Collective segue em andamento.`,
+  'sup.n1':`Valores aproximados em reais. O apoio é pago em dólar pelo GitHub Sponsors (US$ 5, 15 e 50 por mês; empresas a partir de US$ 250). Meta pública: 10 patrocinadores mensais, acompanhada no GitHub Sponsors. A hospedagem fiscal pelo Open Source Collective está planejada.`,
   'sup.n2':`Spectral Registry: o criador fica com 85% de cada venda; 15% custeia a infraestrutura e a evolução da engine.`,
   'road.title':`Roadmap: fases 0 a 4`,'road.sub':`Fases sequenciais com gates de saída. Uma fase só fecha com zero erros no typecheck e a suíte de testes toda verde.`,
   'road.0t':`Fundação e governança`,'road.0d':`Segurança AST, alinhamento de storage buffers, enquadramento OSC e Apache 2.0.`,
@@ -107,21 +107,21 @@ pt: {
   'faq.q2':`Posso usar em um produto comercial?`,'faq.a2':`Sim. A Apache 2.0 permite uso comercial irrestrito sem abrir o código do seu produto, concede licença explícita de patentes de todos os contribuidores e só pede que você mantenha os avisos de direitos autorais nos arquivos originais modificados.`,
   'faq.q3':`E se o meu navegador não suportar WebGPU?`,'faq.a3':`A Expctral faz fallback automático para WebGL2. A TSL transpila para WebGPU e WebGL ao mesmo tempo, então o código que você escreve hoje está pronto para o futuro. O contador ao vivo no topo desta página mostra qual renderizador o seu navegador está usando agora.`,
   'faq.q4':`Para onde vai o meu apoio?`,'faq.a4':`A primeira meta (R$ 15.000) custeia servidores, domínios, certificados e a infraestrutura inicial do Sinapse Compiler. A segunda (R$ 50.000) consolida o Prism Studio, traz suporte de engenharia sênior e prepara a rodada anjo.`,
-  'faq.q5':`Como funciona a governança via OSC?`,'faq.a5':`O plano é a hospedagem fiscal pelo Open Source Collective, organização sem fins lucrativos 501(c)(6) dos Estados Unidos, com integração ao GitHub Sponsors para patrocínios da comunidade e B2B e transparência financeira pública. A adesão ainda está em andamento.`,
+  'faq.q5':`Como o dinheiro é administrado?`,'faq.a5':`Hoje o apoio entra pelo GitHub Sponsors. A hospedagem fiscal pelo Open Source Collective, organização sem fins lucrativos 501(c)(6) dos Estados Unidos, está planejada para trazer nota fiscal para empresas e transparência financeira pública; a adesão ainda não começou.`,
   'faq.q6':`Como funciona o marketplace?`,'faq.a6':`No Spectral Registry, criadores publicam materiais TSL, presets e projetos 3D. 85% de cada venda vai para o criador e 15% fica com a plataforma para infraestrutura e evolução da engine.`,
   'faq.q7':`Já posso usar a plataforma?`,'faq.a7':`O desenvolvimento segue as fases 0 a 4 (veja o roadmap acima). Hoje você já pode criar uma conta de verdade no Spectral Registry, abrir o Prism Studio e testar o protótipo nesta página para ejetar o TypeScript dele.`,
   'final.title':`O código é seu. A estação é de todos.`,'final.p':`Ajude a construir a infraestrutura aberta do 3D na web e mantenha autonomia total sobre o que você cria.`,'final.repo':`Ver o código no GitHub`,
-  'foot.tag':`Criação 3D open-core no navegador. WebGPU, TSL e Apache 2.0.`,'foot.links':`Links`,'foot.sponsors':`Patrocinadores B2B`,'foot.slot':`Sua marca aqui com um Patrocínio B2B.`,
+  'foot.tag':`Criação 3D open-core no navegador. WebGPU, TSL e Apache 2.0.`,'foot.links':`Links`,'foot.sponsors':`Patrocinadores B2B`,'foot.slot':`Seja o primeiro patrocinador →`,
   'foot.license':`Runtime e compilador visual sob licença Apache 2.0.`,'wa':`Falar no WhatsApp`
 },
 zh: {
   'skip':`跳到正文`,
-  'nav.surf':`四大界面`,'nav.arch':`架构`,'nav.gov':`OSC 治理`,'nav.road':`路线图`,
+  'nav.surf':`四大界面`,'nav.arch':`架构`,'nav.gov':`治理`,'nav.road':`路线图`,
   'hero.title':`在浏览器中创作 3D。代码归你所有。`,
   'hero.sub':`开放核心 3D 创作平台：原生 WebGPU 加速、TSL 转译器，以及基于 Apache 2.0 许可的独立 TypeScript 编译。`,
   'cta.support':`成为支持者`,'cta.try':`试用 Prism Studio 原型`,
   'trust.fps':`在你的浏览器中实时测量`,'trust.frame':`平均帧时间`,'trust.backend':`当前渲染器`,
-  'trust.license':`运行时与编译器许可`,'trust.osc':`财务托管 · 计划中 · 501(c)(6)`,'trust.sponsors':`赞助渠道 · 已上线`,
+  'trust.license':`运行时与编译器许可`,'trust.floss':`funding.json · 已列入目录`,'trust.sponsors':`赞助渠道 · 已上线`,
   'pain.title':`你的作品不该被某个平台绑架。`,'pain.close':`Expctral 正是为终结这一切而生。`,
   'pain.1':`一旦离开平台，我的项目就带不走。`,'pain.2':`我的着色器是拼接起来的字符串，一出错就无从调试。`,
   'pain.3':`着色器语言一变，我就得全部重写。`,'pain.4':`每次都要从一张白纸开始。`,'pain.5':`还没开始创作，就得先装插件和庞大的软件。`,
@@ -177,7 +177,7 @@ zh: {
   'sup.t3a':`工作室与自由职业者`,'sup.t3f1':`优先支持`,'sup.t3f2':`私有 Compute 管线`,'sup.t3f3':`在 Registry 中获得推荐`,
   'sup.t4a':`企业与基金`,'sup.custom':`定制`,'sup.t4f1':`通过 OSC 享受税务抵扣（即将推出）`,'sup.t4f2':`品牌展示于 Hub 页脚`,'sup.t4f3':`直通工程团队的渠道`,
   'sup.btn':`成为支持者`,'sup.btnB2B':`洽谈赞助`,'sup.soon':`即将开放`,
-  'sup.n1':`价格为巴西雷亚尔近似值。支持通过 GitHub Sponsors 以美元支付（每月 5、15、50 美元；企业 250 美元起）。Open Source Collective 入驻仍在进行中。`,
+  'sup.n1':`价格为巴西雷亚尔近似值。支持通过 GitHub Sponsors 以美元支付（每月 5、15、50 美元；企业 250 美元起）。公开目标：10 位月度赞助者，可在 GitHub Sponsors 查看进度。计划通过 Open Source Collective 进行财务托管。`,
   'sup.n2':`Spectral Registry：每笔销售的 85% 归创作者；15% 用于基础设施和引擎发展。`,
   'road.title':`路线图：第 0 至 4 阶段`,'road.sub':`按顺序推进并设有退出关卡。只有类型检查零错误、测试全部通过，阶段才算完成。`,
   'road.0t':`基础与治理`,'road.0d':`AST 安全、存储缓冲区对齐、OSC 与 Apache 2.0 框架。`,
@@ -190,11 +190,11 @@ zh: {
   'faq.q2':`可以用于商业产品吗？`,'faq.a2':`可以。Apache 2.0 允许不受限制的商业使用，无需开放你产品的代码；每位贡献者都明确授予专利许可；你只需在修改过的原始文件中保留版权声明。`,
   'faq.q3':`如果我的浏览器不支持 WebGPU 怎么办？`,'faq.a3':`Expctral 会自动回退到 WebGL2。TSL 可同时转译为 WebGPU 和 WebGL，你今天写的代码面向未来。本页顶部的实时计数器会显示你的浏览器当前使用的渲染器。`,
   'faq.q4':`我的支持款项会用在哪里？`,'faq.a4':`第一个目标（R$ 15,000）用于服务器、域名、证书和 Sinapse 编译器的初始基础设施；第二个目标（R$ 50,000）用于完善 Prism Studio、引入资深工程支持并筹备天使轮。`,
-  'faq.q5':`OSC 治理如何运作？`,'faq.a5':`计划通过美国 501(c)(6) 非营利组织 Open Source Collective 进行财务托管，并结合 GitHub Sponsors 接收社区与 B2B 赞助，财务公开透明。入驻仍在进行中。`,
+  'faq.q5':`资金如何管理？`,'faq.a5':`目前的支持通过 GitHub Sponsors 进行。计划通过美国 501(c)(6) 非营利组织 Open Source Collective 进行财务托管，为企业提供发票并公开财务；入驻尚未开始。`,
   'faq.q6':`市场如何运作？`,'faq.a6':`在 Spectral Registry 中，创作者发布 TSL 材质、预设和 3D 项目。每笔销售的 85% 归创作者，15% 归平台，用于基础设施和引擎发展。`,
   'faq.q7':`现在就能使用平台吗？`,'faq.a7':`开发按第 0 至 4 阶段推进（见上方路线图）。现在你已经可以在 Spectral Registry 注册真实账户、打开 Prism Studio，并在本页试用原型导出 TypeScript。`,
   'final.title':`代码属于你，创作站属于所有人。`,'final.p':`一起构建 Web 3D 的开放基础设施，并对你的创作保有完全自主。`,'final.repo':`在 GitHub 上查看源代码`,
-  'foot.tag':`浏览器中的开放核心 3D 创作。WebGPU、TSL 与 Apache 2.0。`,'foot.links':`链接`,'foot.sponsors':`B2B 赞助商`,'foot.slot':`成为 B2B 赞助商，让你的品牌出现在这里。`,
+  'foot.tag':`浏览器中的开放核心 3D 创作。WebGPU、TSL 与 Apache 2.0。`,'foot.links':`链接`,'foot.sponsors':`B2B 赞助商`,'foot.slot':`成为首位赞助者 →`,
   'foot.license':`运行时与可视化编译器采用 Apache 2.0 许可。`,'wa':`通过 WhatsApp 联系`
 }};
 
@@ -225,14 +225,6 @@ Object.assign(I18N.pt, {
   'pkg.2':`Um vórtice cobre rápido que se dissolve em esmeralda. Muita energia, menos densidade.`,
   'pkg.3':`Uma nebulosa violeta densa com brilhos cobre e deriva lenta.`,
   'pkg.4':`Um anel de telemetria ciano com profundidade violeta, pensado para painéis.`,
-  'dlg.supTitle':`O apoio abre com o Open Source Collective`,
-  'dlg.supP1':`A Expctral está em processo de adesão à hospedagem fiscal do Open Source Collective (501(c)(6)) e ao GitHub Sponsors. Assim que a adesão for concluída, este botão leva direto ao checkout do plano escolhido.`,
-  'dlg.supP2':`Seu apoio vai custear servidores, domínios, certificados e o Sinapse Compiler (meta V1.0: R$ 15.000) e, depois, o Prism Studio e a engenharia sênior (meta V1.5: R$ 50.000). O código continua aberto sob Apache 2.0.`,
-  'dlg.repo':`Acompanhar o repositório no GitHub`,
-  'dlg.b2bTitle':`Apoio corporativo à infraestrutura aberta`,
-  'dlg.b2b1':`Patrocínio B2B via Open Source Collective (planejado), com sua marca no rodapé do Hub e canal direto com a engenharia.`,
-  'dlg.b2b2':`Investimento anjo formalizado por Mútuo Conversível (Brasil) ou SAFE (Estados Unidos), convertido em participação na reorganização internacional.`,
-  'dlg.b2b3':`O canal oficial de contato para empresas e investidores será publicado aqui.`,
   'ada.status':`Prévia · diagnóstico por regras rodando no seu navegador. O modelo local (ONNX Runtime Web com WebGPU + Transformers.js) chega na Fase 2.`,
   'ada.diag':`Diagnosticar grafo`,'ada.fix':`Corrigir automaticamente`
 });
@@ -250,14 +242,6 @@ Object.assign(I18N.zh, {
   'pkg.2':`快速的铜色漩涡，逐渐融入翡翠色。高能量，低密度。`,
   'pkg.3':`浓密的紫罗兰星云，点缀铜色高光，缓慢漂移。`,
   'pkg.4':`带有紫罗兰纵深的青色遥测光环，适合仪表盘。`,
-  'dlg.supTitle':`支持将通过 Open Source Collective 开放`,
-  'dlg.supP1':`Expctral 正在申请加入 Open Source Collective（501(c)(6)）的财务托管和 GitHub Sponsors。入驻完成后，此按钮将直接带你进入所选方案的结账页面。`,
-  'dlg.supP2':`你的支持将用于服务器、域名、证书和 Sinapse 编译器（V1.0 目标：R$ 15,000），随后用于 Prism Studio 和资深工程（V1.5 目标：R$ 50,000）。代码依旧以 Apache 2.0 开放。`,
-  'dlg.repo':`在 GitHub 上关注仓库`,
-  'dlg.b2bTitle':`企业对开放基础设施的支持`,
-  'dlg.b2b1':`通过 Open Source Collective 进行 B2B 赞助（计划中），品牌展示于 Hub 页脚，并享有直通工程团队的渠道。`,
-  'dlg.b2b2':`天使投资通过可转换借款（巴西 Mútuo Conversível）或 SAFE（美国）进行，并在国际架构重组时转换为股权。`,
-  'dlg.b2b3':`面向企业和投资人的官方联系渠道将在此公布。`,
   'ada.status':`预览 · 基于规则的诊断在你的浏览器中运行。本地模型（基于 WebGPU 的 ONNX Runtime Web + Transformers.js）将在第 2 阶段上线。`,
   'ada.diag':`诊断节点图`,'ada.fix':`自动修复`
 });
@@ -272,6 +256,22 @@ Object.assign(I18N.zh, {
   'upd.sub':`Expctral 各模块的当前版本与路线图中的下一版本。最近更新：`,
   'upd.fallback':`Sinapse Engine、Prism Studio、Spectral Registry、Landing Hub、Dra. Ada、多人协作、代码导出与治理的完整状态见更新页面。`,
   'upd.all':`查看全部更新`
+});
+Object.assign(I18N.pt, {
+  'nav.sponsor':`♥\uFE0E Apoiar`,
+  'gov.invT':`Investidores e empresas`,
+  'gov.invP':`A Expctral está aberta a conversas de pré-seed, patrocínio de empresas e pilotos com equipes que publicam 3D na web. Escreva direto para o fundador.`,
+  'gov.invMail':`Escrever para o fundador`,'gov.invSp':`Patrocínio de empresa (a partir de US$ 250/mês)`,
+  'faq.q8':`Como patrocino a Expctral?`,'faq.a8':`Pelo GitHub Sponsors: US$ 5, 15 ou 50 por mês para pessoas e a partir de US$ 250 por mês para empresas, que também ganham o logo no rodapé do Hub. Empresas que precisam de um acordo sob medida podem escrever para gabrielmezzetti173@gmail.com.`,
+  'faq.q9':`A Expctral recebe fundos de open source?`,'faq.a9':`A Expctral publica um manifesto funding.json e está listada no diretório do FLOSS/fund, para que fundos de open source possam encontrá-la e avaliá-la. Nenhuma bolsa foi recebida até agora.`
+});
+Object.assign(I18N.zh, {
+  'nav.sponsor':`♥\uFE0E 赞助`,
+  'gov.invT':`投资人与企业`,
+  'gov.invP':`Expctral 欢迎种子前轮洽谈、企业赞助，以及与在网页上发布 3D 的团队开展试点合作。请直接联系创始人。`,
+  'gov.invMail':`联系创始人`,'gov.invSp':`企业赞助（每月 250 美元起）`,
+  'faq.q8':`如何赞助 Expctral？`,'faq.a8':`通过 GitHub Sponsors：个人每月 5、15 或 50 美元，企业每月 250 美元起，企业还可在 Hub 页脚展示品牌标志。需要定制协议的企业可发邮件至 gabrielmezzetti173@gmail.com。`,
+  'faq.q9':`Expctral 是否获得开源基金支持？`,'faq.a9':`Expctral 发布了 funding.json 清单并已列入 FLOSS/fund 目录，开源基金可借此找到并评估项目。目前尚未获得任何资助。`
 });
 Object.assign(I18N.pt, { 'smap.hint':`Passe o mouse numa linha para achar o nó. Clique para ir até ele.` });
 Object.assign(I18N.zh, { 'smap.hint':`将鼠标移到某一行即可找到对应节点，点击可跳转。` });
@@ -401,32 +401,16 @@ const toastEl = document.getElementById('toast'); let toastT = 0;
 function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('is-on'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('is-on'), 2600); }
 
 /* ================= LINKS / CTAs ================= */
-const supportDlg = document.getElementById('supportDlg'), b2bDlg = document.getElementById('b2bDlg');
-const openDlg = d => { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); };
 // Ao fechar um diálogo, o foco volta para o botão que o abriu (teclado e leitor de tela não se perdem)
 document.querySelectorAll('dialog').forEach(d => {
   let opener = null;
   new MutationObserver(() => { if (d.open) opener = document.activeElement; }).observe(d, { attributes:true, attributeFilter:['open'] });
   d.addEventListener('close', () => { if (opener && opener.isConnected && opener.focus) opener.focus(); });
 });
-[supportDlg, b2bDlg].forEach(d => {
-  d.addEventListener('click', e => { if (e.target === d) d.close(); });
-  d.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => d.close()));
-});
+// Botões de apoio: GitHub Sponsors (pessoas) e e-mail B2B (empresas)
 document.querySelectorAll('[data-cta]').forEach(a => {
   const url = LINKS[a.dataset.cta];
-  if (url){ a.href = url; a.target = '_blank'; a.rel = 'noopener'; return; }
-  // Sem link real ainda: o botão explica o enquadramento via OSC / GitHub Sponsors (nada de checkout falso)
-  a.removeAttribute('href'); a.setAttribute('role', 'button'); a.tabIndex = 0;
-  const open = e => {
-    e.preventDefault();
-    if (a.dataset.cta === 'b2b'){ openDlg(b2bDlg); return; }
-    const tier = a.closest('.tier');
-    document.getElementById('supTier').textContent = tier ? `${tier.querySelector('h3').textContent} · ${tier.querySelector('.price').textContent}` : 'SUPPORT TIERS';
-    openDlg(supportDlg);
-  };
-  a.addEventListener('click', open);
-  a.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') open(e); });
+  if (url){ a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
 });
 if (LINKS.whatsapp){ const wa = document.getElementById('waFloat'); wa.href = LINKS.whatsapp; wa.hidden = false; }
 const extra = document.getElementById('extraLinks');
