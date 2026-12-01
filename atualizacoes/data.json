@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-07",
+ "updated": "2026-12-01",
  "currentPhase": 0,
  "repo": "https://github.com/MEZZETTI4096/expctral",
  "statuses": {
@@ -1037,53 +1037,62 @@
   {
    "id": "governance",
    "name": "Governance & Monetization",
-   "tag": "OSC // APACHE 2.0",
+   "tag": "SPONSORS // APACHE 2.0",
    "color": "#FF9F1C",
-   "status": "pending",
+   "status": "live",
    "now": {
     "version": {
-     "en": "Defined model, fundraising not open",
-     "pt": "Modelo definido, arrecadação não aberta",
-     "zh": "模式已确定，筹款尚未开放"
+     "en": "Sponsorship open via GitHub Sponsors",
+     "pt": "Patrocínio aberto pelo GitHub Sponsors",
+     "zh": "已通过 GitHub Sponsors 开放赞助"
     },
     "summary": {
-     "en": "License, support tiers and goals are defined. Enrollment with the Open Source Collective has not been completed yet.",
-     "pt": "Licença, tiers de apoio e metas estão definidos. A adesão ao Open Source Collective ainda não foi concluída.",
-     "zh": "许可证、支持方案和目标均已确定。Open Source Collective 的入驻尚未完成。"
+     "en": "Support is live on GitHub Sponsors since 29/11/2026, the project is listed on the FLOSS/fund directory and every repository carries the Apache 2.0 license. Fiscal hosting through the Open Source Collective has not started yet.",
+     "pt": "O apoio está no ar pelo GitHub Sponsors desde 29/11/2026, o projeto está listado no diretório do FLOSS/fund e todos os repositórios têm a licença Apache 2.0. A hospedagem fiscal pelo Open Source Collective ainda não começou.",
+     "zh": "自 2026/11/29 起已通过 GitHub Sponsors 接受支持，项目已列入 FLOSS/fund 目录，所有仓库均采用 Apache 2.0 许可。通过 Open Source Collective 的财务托管尚未开始。"
     },
     "items": [
      {
       "t": {
-       "en": "Open-core under Apache 2.0",
-       "pt": "Open-core sob Apache 2.0",
-       "zh": "基于 Apache 2.0 的开放核心"
+       "en": "Open-core under Apache 2.0 (LICENSE in all 5 repositories)",
+       "pt": "Open-core sob Apache 2.0 (LICENSE nos 5 repositórios)",
+       "zh": "基于 Apache 2.0 的开放核心（5 个仓库均含 LICENSE）"
       },
       "s": "live",
-      "ev": "../#governanca"
+      "ev": "https://github.com/MEZZETTI4096/expctral/blob/main/LICENSE"
      },
      {
       "t": {
-       "en": "Tiers: Espectro Semente R$ 25, Dev da Galáxia R$ 75, Órbita Residente R$ 250, B2B custom",
-       "pt": "Tiers: Espectro Semente R$ 25, Dev da Galáxia R$ 75, Órbita Residente R$ 250, B2B sob medida",
-       "zh": "方案：Espectro Semente R$ 25、Dev da Galáxia R$ 75、Órbita Residente R$ 250、B2B 定制"
+       "en": "GitHub Sponsors: monthly tiers of US$ 5, 15, 50 and 250 (companies)",
+       "pt": "GitHub Sponsors: tiers mensais de US$ 5, 15, 50 e 250 (empresas)",
+       "zh": "GitHub Sponsors：每月 5、15、50 与 250 美元（企业）方案"
       },
-      "s": "spec",
+      "s": "live",
+      "ev": "https://github.com/sponsors/MEZZETTI4096"
+     },
+     {
+      "t": {
+       "en": "Goals: US$ 3,000 (MVP V1.0) and US$ 10,000 (consolidation V1.5); public goal of 10 monthly sponsors",
+       "pt": "Metas: US$ 3.000 (MVP V1.0) e US$ 10.000 (consolidação V1.5); meta pública de 10 patrocinadores mensais",
+       "zh": "目标：3,000 美元（MVP V1.0）与 10,000 美元（巩固 V1.5）；公开目标为 10 位月度赞助者"
+      },
+      "s": "live",
       "ev": "../#apoio"
      },
      {
       "t": {
-       "en": "Goals: R$ 15,000 (MVP V1.0) and R$ 50,000 (consolidation V1.5)",
-       "pt": "Metas: R$ 15.000 (MVP V1.0) e R$ 50.000 (consolidação V1.5)",
-       "zh": "目标：R$ 15,000（MVP V1.0）与 R$ 50,000（巩固 V1.5）"
+       "en": "funding.json published and listed on the FLOSS/fund directory",
+       "pt": "funding.json publicado e listado no diretório do FLOSS/fund",
+       "zh": "已发布 funding.json 并列入 FLOSS/fund 目录"
       },
-      "s": "spec",
-      "ev": "../#apoio"
+      "s": "live",
+      "ev": "https://dir.fundingjson.org/"
      },
      {
       "t": {
-       "en": "Fiscal hosting via Open Source Collective (501(c)(6)) + GitHub Sponsors",
-       "pt": "Hospedagem fiscal via Open Source Collective (501(c)(6)) + GitHub Sponsors",
-       "zh": "通过 Open Source Collective（501(c)(6)）+ GitHub Sponsors 进行财务托管"
+       "en": "Fiscal hosting via Open Source Collective (501(c)(6))",
+       "pt": "Hospedagem fiscal via Open Source Collective (501(c)(6))",
+       "zh": "通过 Open Source Collective（501(c)(6)）进行财务托管"
       },
       "s": "pending"
      }
@@ -1091,32 +1100,32 @@
    },
    "next": {
     "version": {
-     "en": "Active donations → international structure",
-     "pt": "Doações ativas → estrutura internacional",
-     "zh": "开启捐助 → 国际架构"
+     "en": "First sponsors → fiscal host → international structure",
+     "pt": "Primeiros patrocinadores → hospedagem fiscal → estrutura internacional",
+     "zh": "首批赞助者 → 财务托管 → 国际架构"
     },
     "phase": 0,
     "summary": {
-     "en": "Phase 0 opens donations through the fiscal host; Phase 4 executes the international restructuring.",
-     "pt": "A Fase 0 abre as doações pela hospedagem fiscal; a Fase 4 executa a reorganização internacional.",
-     "zh": "第 0 阶段通过财务托管开放捐助；第 4 阶段执行国际架构重组。"
+     "en": "Phase 0 already opened sponsorship on GitHub Sponsors; the Open Source Collective adds invoices for companies. Phase 4 executes the international restructuring.",
+     "pt": "A Fase 0 já abriu o patrocínio no GitHub Sponsors; o Open Source Collective acrescenta nota fiscal para empresas. A Fase 4 executa a reorganização internacional.",
+     "zh": "第 0 阶段已在 GitHub Sponsors 开放赞助；Open Source Collective 将为企业提供发票。第 4 阶段执行国际架构重组。"
     },
     "items": [
      {
       "t": {
-       "en": "Phase 0: OSC + GitHub Sponsors enrollment and active donations",
-       "pt": "Fase 0: adesão ao OSC + GitHub Sponsors e doações ativas",
-       "zh": "第 0 阶段：入驻 OSC + GitHub Sponsors 并开放捐助"
+       "en": "Phase 0: GitHub Sponsors live (done) · Open Source Collective enrollment",
+       "pt": "Fase 0: GitHub Sponsors no ar (concluído) · adesão ao Open Source Collective",
+       "zh": "第 0 阶段：GitHub Sponsors 已上线（完成）· 入驻 Open Source Collective"
       },
       "s": "pending"
      },
      {
       "t": {
-       "en": "Angel investment via Convertible Loan (Brazil) or SAFE (US)",
-       "pt": "Investimento anjo via Mútuo Conversível (Brasil) ou SAFE (EUA)",
-       "zh": "通过可转换借款（巴西）或 SAFE（美国）进行天使投资"
+       "en": "Pre-seed conversations and angel investment via Convertible Loan (Brazil) or SAFE (US)",
+       "pt": "Conversas de pré-seed e investimento anjo via Mútuo Conversível (Brasil) ou SAFE (EUA)",
+       "zh": "种子前轮洽谈，以及通过可转换借款（巴西）或 SAFE（美国）进行的天使投资"
       },
-      "s": "planned"
+      "s": "dev"
      },
      {
       "t": {
@@ -1136,13 +1145,29 @@
       "zh": "支持方案"
      },
      "href": "../#apoio"
+    },
+    {
+     "label": {
+      "en": "GitHub Sponsors",
+      "pt": "GitHub Sponsors",
+      "zh": "GitHub Sponsors"
+     },
+     "href": "https://github.com/sponsors/MEZZETTI4096"
+    },
+    {
+     "label": {
+      "en": "funding.json",
+      "pt": "funding.json",
+      "zh": "funding.json"
+     },
+     "href": "https://github.com/MEZZETTI4096/expctral/blob/main/funding.json"
     }
    ],
    "sources": [
     {
-     "en": "Business dossier and one-pagers (24/09/2026); OSC enrollment not completed according to the founder",
-     "pt": "Dossiê de negócios e one-pagers (24/09/2026); adesão ao OSC não concluída segundo o fundador",
-     "zh": "商业档案与一页纸简介（2026/09/24）；据创始人说明，OSC 入驻尚未完成"
+     "en": "GitHub Sponsors dashboard and FLOSS/fund directory, 29/11/2026; OSC enrollment not started according to the founder",
+     "pt": "Painel do GitHub Sponsors e diretório do FLOSS/fund, 29/11/2026; adesão ao OSC não iniciada segundo o fundador",
+     "zh": "GitHub Sponsors 控制台与 FLOSS/fund 目录（2026/11/29）；据创始人说明，OSC 入驻尚未开始"
     }
    ]
   }
@@ -1172,11 +1197,11 @@
     },
     {
      "t": {
-      "en": "OSC / Apache 2.0 framework and active donations",
-      "pt": "Enquadramento OSC / Apache 2.0 e doações ativas",
-      "zh": "OSC / Apache 2.0 框架与开放捐助"
+      "en": "Apache 2.0 framework and sponsorship open (GitHub Sponsors)",
+      "pt": "Enquadramento Apache 2.0 e patrocínio aberto (GitHub Sponsors)",
+      "zh": "Apache 2.0 框架与开放赞助（GitHub Sponsors）"
      },
-     "s": "pending"
+     "s": "live"
     },
     {
      "t": {
@@ -1193,6 +1218,14 @@
       "zh": "存储缓冲区对齐"
      },
      "s": "spec"
+    },
+    {
+     "t": {
+      "en": "Fiscal hosting via Open Source Collective",
+      "pt": "Hospedagem fiscal via Open Source Collective",
+      "zh": "通过 Open Source Collective 进行财务托管"
+     },
+     "s": "pending"
     }
    ]
   },
@@ -1370,6 +1403,41 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-11-29",
+   "version": "Sponsorship · Phase 0",
+   "faces": [
+    "governance",
+    "landing"
+   ],
+   "title": {
+    "en": "Sponsorship is open",
+    "pt": "O patrocínio está aberto",
+    "zh": "赞助正式开放"
+   },
+   "items": [
+    {
+     "en": "GitHub Sponsors live: US$ 5, 15, 50 and 250 per month, public goal of 10 monthly sponsors",
+     "pt": "GitHub Sponsors no ar: US$ 5, 15, 50 e 250 por mês, meta pública de 10 patrocinadores mensais",
+     "zh": "GitHub Sponsors 上线：每月 5、15、50 与 250 美元，公开目标为 10 位月度赞助者"
+    },
+    {
+     "en": "Apache 2.0 LICENSE and Sponsor button in the 5 repositories",
+     "pt": "LICENSE Apache 2.0 e botão Sponsor nos 5 repositórios",
+     "zh": "5 个仓库均加入 Apache 2.0 LICENSE 与 Sponsor 按钮"
+    },
+    {
+     "en": "funding.json published and listed on the FLOSS/fund directory",
+     "pt": "funding.json publicado e listado no diretório do FLOSS/fund",
+     "zh": "发布 funding.json 并列入 FLOSS/fund 目录"
+    },
+    {
+     "en": "Hub support buttons now go to GitHub Sponsors and the B2B email",
+     "pt": "Botões de apoio do Hub agora levam ao GitHub Sponsors e ao e-mail B2B",
+     "zh": "Hub 支持按钮现直达 GitHub Sponsors 与 B2B 邮箱"
+    }
+   ]
+  },
   {
    "date": "2026-11-07",
    "version": "Optic Modulator · Ciclo 1",

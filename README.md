@@ -11,6 +11,11 @@ Landing page da **Expctral**, ecossistema open-core de criação 3D no navegador
 - **Pessoas:** US$ 5, 15 ou 50 por mês em [github.com/sponsors/MEZZETTI4096](https://github.com/sponsors/MEZZETTI4096).
 - **Empresas:** a partir de US$ 250 por mês (logo na landing, no Registry e neste README). Formatos sob medida: gabrielmezzetti173@gmail.com.
 - **Fundos de open source:** o [`funding.json`](funding.json) segue o padrão do FLOSS/fund.
+- **Investidores e parcerias:** gabrielmezzetti173@gmail.com, assunto "Expctral — investor/company inquiry".
+
+### Patrocinadores
+<!-- sponsors: empresas do tier de US$ 250+ entram aqui, como <a href="URL"><img src="LOGO" alt="NOME" height="40"></a> -->
+Seja o primeiro: [github.com/sponsors/MEZZETTI4096](https://github.com/sponsors/MEZZETTI4096).
 
 Licença: [Apache 2.0](LICENSE).
 
@@ -27,7 +32,7 @@ Licença: [Apache 2.0](LICENSE).
 - **Spectral Registry**: catálogo de pacotes `.exp` com busca e filtros, Refract com árvore de linhagem imutável, simulação do split 85/15, importar (arrastar e soltar) e exportar `.exp`.
 - **Eject** no formato de editor (abas, numeração de linhas, cabeçalho SPDX Apache-2.0).
 - **Dra. Ada**: dock com diagnóstico e auto-fix por regras, lendo o estado real do grafo. O modelo local (ONNX Runtime Web + Transformers.js) é Fase 2 — a página não finge que ele está rodando.
-- **Apoio**: botões abrem o enquadramento OSC / GitHub Sponsors; barras de meta ficam "pendentes" até `FUNDING.raisedBRL` ser preenchido.
+- **Apoio**: os botões levam ao GitHub Sponsors (pessoas) e ao e-mail B2B (empresas); as barras de meta usam `FUNDING.raisedBRL`. O menu tem o link "Apoiar" e a seção de governança tem o bloco "Investidores e empresas".
 - Runtime WebGPU carregado de forma lazy (após o load, em tempo ocioso, quando o canvas fica visível).
 
 ## V4 — Central de atualizações (12/10/2026)
